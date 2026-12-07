@@ -64,6 +64,8 @@ Bitcoin Purity 最新正式版本为 `v1.2.1`。全部语言的版本展示、�
 
 Mining Dutch 使用 `https://www.mining-dutch.nl/`，标注为 Bitcoin Purity 首个 PPS 矿池。
 
+XMR-MININGPOOL 使用 `https://xmr-miningpool.com/`，标注为 SOLO 模式矿池。
+
 在 Mining options 的介绍段落后提供完整挖矿手册链接。简体中文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_zh.pdf`，正体中文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_zh-Hant.pdf`，英文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_en.pdf`。本规格当前支持的页面语言为英文、简体中文和正体中文。
 
 ## BBS 后台管理

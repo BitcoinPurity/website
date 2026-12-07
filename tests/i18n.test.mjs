@@ -9,7 +9,7 @@ import {
 } from "../src/lib/i18n.ts";
 import { PARTNER_POOLS } from "../src/content/links.ts";
 
-test("partner pools include Mining Dutch after Rabid Mining", () => {
+test("partner pools include XMR-MININGPOOL after Mining Dutch", () => {
   assert.deepEqual(
     PARTNER_POOLS.map((pool) => pool.name),
     [
@@ -18,9 +18,10 @@ test("partner pools include Mining Dutch after Rabid Mining", () => {
       "ArgfaMining",
       "Rabid Mining",
       "Mining Dutch",
+      "XMR-MININGPOOL",
     ],
   );
-  const rabid = PARTNER_POOLS.at(-2);
+  const rabid = PARTNER_POOLS.at(-3);
   assert.equal(rabid.website, "https://pool.rabidmining.com/btc1#pool");
   assert.equal(
     rabid.description,
@@ -34,7 +35,7 @@ test("partner pools include Mining Dutch after Rabid Mining", () => {
     translator("zh-TW")(rabid.description),
     "由 YouTuber 營運的礦池，支援 PPLNS 和 SOLO 挖礦。",
   );
-  const miningDutch = PARTNER_POOLS.at(-1);
+  const miningDutch = PARTNER_POOLS.at(-2);
   assert.equal(miningDutch.website, "https://www.mining-dutch.nl/");
   assert.equal(miningDutch.description, "The first PPS pool for Bitcoin Purity.");
   assert.equal(
@@ -45,6 +46,11 @@ test("partner pools include Mining Dutch after Rabid Mining", () => {
     translator("zh-TW")(miningDutch.description),
     "Bitcoin Purity 首個 PPS 礦池。",
   );
+  const xmrMiningPool = PARTNER_POOLS.at(-1);
+  assert.equal(xmrMiningPool.website, "https://xmr-miningpool.com/");
+  assert.equal(xmrMiningPool.description, "Offers SOLO mining.");
+  assert.equal(translator("zh-CN")(xmrMiningPool.description), "提供 SOLO 挖矿。");
+  assert.equal(translator("zh-TW")(xmrMiningPool.description), "提供 SOLO 挖礦。");
 });
 
 test("localized links retain anchors and leave external and asset paths intact", () => {

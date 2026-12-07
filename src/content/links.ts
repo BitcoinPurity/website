@@ -57,6 +57,11 @@ export const PARTNER_POOLS = [
     website: "https://www.mining-dutch.nl/",
     description: "The first PPS pool for Bitcoin Purity.",
   },
+  {
+    name: "XMR-MININGPOOL",
+    website: "https://xmr-miningpool.com/",
+    description: "Offers SOLO mining.",
+  },
 ] as const;
 
 export const MINING_MANUALS = {
