@@ -6,10 +6,10 @@ export const protocol = {
   knotsBase: "29.4.0",
   coreConsensusBaseline: "29.4",
   version: {
-    release: "1.2.1",
+    release: "1.3.0",
     isReleaseCandidate: false,
     legacyReleaseTag: "v29.4.purity20260830rc2",
-    p2pUserAgent: "/Satoshi:29.4/Purity:1.2.1/",
+    p2pUserAgent: "/Satoshi:29.4/Purity:1.3.0/",
   },
   license: "MIT",
   binaries: ["bitcoind", "bitcoin-qt", "bitcoin-cli"] as const,
@@ -41,7 +41,7 @@ export const protocol = {
       startdiff: "500K",
       maxdiff: "1100K",
     },
-    releaseTag: "v1.2.1",
+    releaseTag: "v1.3.0",
   },
   rdts: {
     maxOutputScriptSize: 34,
