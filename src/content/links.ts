@@ -17,6 +17,7 @@ export const CONTACT = {
 } as const;
 
 export const SERVICES = {
+  signetFaucet: "https://signet-faucet.bitcoinpurity.org/",
   poolMonitor: "https://pool.bitcoinpurity.org",
   mempoolExplorer: "https://mempool.bitcoinpurity.org",
   bbs: "https://bbs.bitcoinpurity.org",

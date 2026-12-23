@@ -114,3 +114,7 @@
 - 增加 XMR-MININGPOOL，链接到 `https://xmr-miningpool.com/`，标注为 SOLO 模式矿池。
 - 在 Mining options 的介绍段落后提供完整挖矿手册链接：简体中文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_zh.pdf`，正体中文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_zh-Hant.pdf`，英文页面使用 `https://downloads.bitcoinpurity.org/docs/Bitcoin_Purity_Mining_Manual_v0.9.2_en.pdf`。
 - 不新增 API 或站内路由。当前官网支持英文、简体中文及正体中文；尚无葡萄牙语页面。
+
+## 开发者页面
+
+英文、简体中文和正体中文开发者页展示可点击的 Signet 水龙头网址 `https://signet-faucet.bitcoinpurity.org/`。

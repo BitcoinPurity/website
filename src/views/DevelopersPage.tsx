@@ -2,6 +2,7 @@ import { translator, type LocalizedProps } from "@/lib/i18n";
 import { Container } from "@/components/Container";
 import { ExternalLink } from "@/components/ExternalLink";
 import { PageHeader } from "@/components/PageHeader";
+import { SERVICES } from "@/content/links";
 import { protocol } from "@/content/protocol";
 
 export default function DevelopersPage({ locale = "en" }: LocalizedProps = {}) {
@@ -57,6 +58,17 @@ export default function DevelopersPage({ locale = "en" }: LocalizedProps = {}) {
           </ExternalLink>
           {t(".")}
         </aside>
+
+        <section>
+          <h2 className="text-3xl text-ink">{t("Signet faucet")}</h2>
+          <ExternalLink
+            locale={locale}
+            href={SERVICES.signetFaucet}
+            className="mt-4 inline-block break-all text-gold hover:underline"
+          >
+            {SERVICES.signetFaucet}
+          </ExternalLink>
+        </section>
 
         <section>
           <h2 className="text-3xl text-ink">{t("Versioning")}</h2>

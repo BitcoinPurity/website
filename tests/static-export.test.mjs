@@ -332,3 +332,13 @@ test("mobile navigation is included in static HTML for each language", () => {
     assert.ok(html.includes(`aria-label="${label}"`), locale);
   }
 });
+
+test("each developers page links to the Purity Signet faucet and shows its URL", () => {
+  const url = "https://signet-faucet.bitcoinpurity.org/";
+  for (const locale of locales) {
+    const path = localePath("/developers", locale).replace(/\/$/, "");
+    const html = readFileSync(new URL(`../out${path}/index.html`, import.meta.url), "utf8");
+    assert.ok(html.includes(`href="${url}"`), path);
+    assert.ok(html.includes(`>${url}<`), path);
+  }
+});

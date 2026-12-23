@@ -72,3 +72,7 @@ BBS 的 `GET /`、`GET /category/:slug`、`GET /board/:slug` 显示当前登录�
 - `POST /board/:slug/new`：沿用登录、限流和可发帖状态校验，成功 303 跳转主题。
 - 旧数字 `GET /board/:id` 与 `GET /board/:id/new`：存在且正常的子版块 301 跳转到 slug 地址，保留查询参数；旧数字 POST 仍直接处理发帖。
 - 不存在或归档的版块及所属分类返回 404；版块浏览和发帖 GET 响应使用 `private, no-store`。主题 URL、后台操作与数据库关联继续使用 ID。
+
+## Signet 水龙头
+
+开发者页仅链接至 `https://signet-faucet.bitcoinpurity.org/`，主站不调用水龙头 API。

@@ -87,3 +87,7 @@ XMR-MININGPOOL 使用 `https://xmr-miningpool.com/`，标注为 SOLO 模式矿�
 首页钱包入口与 `/users#wallet` 主推 PurityWallet，用户页先显示 Android 移动钱包和多平台 PC 钱包，分别提供 `https://github.com/PurityWallet/PurityWallet` 与 `https://github.com/PurityWallet/PurityWalletPC` 的源码和发布列表入口。主站不固定旧版钱包下载，也不继续内嵌旧版 Android 构建教程；构建说明由对应源码仓库维护。
 
 BlueWallet 与 Sparrow Wallet 分别列为移动端和桌面端备选，位于主推钱包之后。保留手动 Electrum 配置、Sparrow Wallet 2.5.3 或更早版本限制、Private Electrum 选择及安全指南。三种语言内容一致，原 `/users#wallet` 锚点定位至主推钱包。
+
+## 开发者页面
+
+三种语言的开发者页在版本说明前显示 Signet 水龙头完整网址 `https://signet-faucet.bitcoinpurity.org/`，点击后在新标签页打开。

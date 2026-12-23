@@ -29,6 +29,7 @@
   "are legacy identifiers.": "，屬於舊版標識。",
   "supersedes them under the new convention.": "按照新規則取代這些舊標籤。",
   "Documents": "文件",
+  "Signet faucet": "Signet 水龍頭",
   "Deep-reorg parking RPCs": "深度重組暫存 RPC",
   "Parking is local policy, not consensus. Operators review parked blocks with": "暫存是本地策略，不是共識。運營者審查暫存區塊時使用",
   "and": "和",
